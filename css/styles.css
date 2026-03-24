@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f1ea;
+  color: #222;
+}
+
+.topbar {
+  background: #61122f;
+  color: #fff;
+  padding: 18px 22px;
+  border-bottom: 4px solid #8f1d3e;
+}
+
+.brand-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.brand {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.9rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 4px;
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 18px 40px;
+}
+
+.hero-title {
+  text-align: center;
+  margin: 10px 0 24px;
+  font-size: 2rem;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 170px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #7b1539, #9a3555);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  transition: transform .15s ease, opacity .15s ease;
+  text-align: center;
+  padding: 16px;
+}
+
+.tile:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.tile.secondary {
+  background: linear-gradient(135deg, #2d5b80, #4179a6);
+}
+
+.tile.tertiary {
+  background: linear-gradient(135deg, #3a6a3f, #5a8e5f);
+}
+
+.note {
+  margin-top: 24px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 14px 16px;
+  border: 1px solid #ddd3c7;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 1.1rem;
+}
+
+.category-title {
+  text-align: center;
+  margin: 6px 0 8px;
+  font-size: 2rem;
+}
+
+.category-note {
+  text-align: center;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd3c7;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+  color: #61122f;
+}
+
+.price {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.description {
+  line-height: 1.45;
+  color: #444;
+}
+
+.back-row {
+  margin-bottom: 18px;
+}
+
+.back-btn {
+  display: inline-block;
+  background: #61122f;
+  color: white;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .brand {
+    font-size: 1.45rem;
+  }
+
+  .hero-title, .category-title {
+    font-size: 1.6rem;
+  }
+}
